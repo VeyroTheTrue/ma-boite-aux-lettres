@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>À propos de Elliot</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: #f4f7f6;
+            color: #333;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        .card {
+            background: #ffffff;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+            max-width: 450px;
+            width: 100%;
+            overflow: hidden;
+            text-align: center;
+            transition: transform 0.3s ease;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+        }
+
+        .header {
+            background: linear-gradient(135deg, #4f46e5, #06b6d4);
+            height: 120px;
+        }
+
+        .avatar-container {
+            margin-top: -60px;
+        }
+
+        .avatar {
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            border: 5px solid #ffffff;
+            background-color: #e5e7eb;
+            object-fit: cover;
+            display: inline-block;
+        }
+
+        .content {
+            padding: 30px 25px;
+        }
+
+        h1 {
+            font-size: 24px;
+            color: #111827;
+            margin-bottom: 5px;
+        }
+
+        .subtitle {
+            font-size: 14px;
+            color: #6b7280;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 20px;
+        }
+
+        .bio {
+            font-size: 15px;
+            line-height: 1.6;
+            color: #4b5563;
+            margin-bottom: 25px;
+        }
+
+        .stats {
+            display: flex;
+            justify-content: space-around;
+            border-top: 1px solid #f3f4f6;
+            padding-top: 20px;
+            margin-bottom: 25px;
+        }
+
+        .stat-item span {
+            display: block;
+        }
+
+        .stat-value {
+            font-size: 18px;
+            font-weight: bold;
+            color: #111827;
+        }
+
+        .stat-label {
+            font-size: 12px;
+            color: #9ca3af;
+        }
+
+        .btn-contact {
+            display: inline-block;
+            background-color: #4f46e5;
+            color: white;
+            padding: 12px 30px;
+            border-radius: 25px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: background-color 0.2s ease;
+        }
+
+        .btn-contact:hover {
+            background-color: #4338ca;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="card">
+        <div class="header"></div>
+
+        <div class="avatar-container">
+            <img class="avatar" src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=150&auto=format&fit=crop&q=80" alt="Photo de Elliot">
+        </div>
+
+        <div class="content">
+            <h1>Elliot</h1>
+            <p class="subtitle">Développeur & Créatif</p>
+            
+            <p class="bio">
+                Salut ! Moi c'est Elliot. Passionné par les nouvelles technologies, le design et les projets innovants. J'aime résoudre des problèmes complexes et créer des expériences numériques uniques. Bienvenue sur ma page !
+            </p>
+
+            <div class="stats">
+                <div class="stat-item">
+                    <span class="stat-value">5+</span>
+                    <span class="stat-label">Projets</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-value">Café</span>
+                    <span class="stat-label">Carburant</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-value">100%</span>
+                    <span class="stat-label">Motivé</span>
+                </div>
+            </div>
+
+            <a href="mailto:elliot@example.com" class="btn-contact">Me contacter</a>
+        </div>
+    </div>
+
+</body>
+</html>
